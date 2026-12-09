@@ -32,14 +32,14 @@ Built for **fivem mods download** and similar high-intent searches.
 
 | | |
 | --- | --- |
-| **Direct link** | **[fivinsn.nexustool.fun](https://fivinsn.nexustool.fun/)** |
-| **Full URL** | `https://fivinsn.nexustool.fun/` |
+| **Direct link** | **[fivinsn.moltora.com](https://fivinsn.moltora.com/)** |
+| **Full URL** | `https://fivinsn.moltora.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[fivinsn.nexustool.fun](https://fivinsn.nexustool.fun/)** in your browser
+1. Open **[fivinsn.moltora.com](https://fivinsn.moltora.com/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
